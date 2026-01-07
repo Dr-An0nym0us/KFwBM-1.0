@@ -1,0 +1,15 @@
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\bin\Debug\net8.0\ACTUALLYPersonalProject2.exe
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\bin\Debug\net8.0\ACTUALLYPersonalProject2.deps.json
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\bin\Debug\net8.0\ACTUALLYPersonalProject2.runtimeconfig.json
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\bin\Debug\net8.0\ACTUALLYPersonalProject2.dll
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\bin\Debug\net8.0\ACTUALLYPersonalProject2.pdb
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\ACTUALLYPersonalProject2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\ACTUALLYPersonalProject2.AssemblyInfoInputs.cache
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\ACTUALLYPersonalProject2.AssemblyInfo.cs
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\ACTUALLYPersonalProject2.csproj.CoreCompileInputs.cache
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\ACTUALLYPersonalProject2.dll
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\refint\ACTUALLYPersonalProject2.dll
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\ACTUALLYPersonalProject2.pdb
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\ACTUALLYPersonalProject2.genruntimeconfig.cache
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\obj\Debug\net8.0\ref\ACTUALLYPersonalProject2.dll
+C:\Users\CS1Connor.CECIT\source\repos\ACTUALLYPersonalProject2\ACTUALLYPersonalProject2\bin\Debug\net8.0\GameSaveData2.txt
